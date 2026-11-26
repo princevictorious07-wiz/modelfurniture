@@ -1,0 +1,6 @@
+{
+  "name": "Prince Globe Furniture",
+  "description": "Handcrafted Nigerian mahogany, bespoke upholstery, and architectural furniture showroom with nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
